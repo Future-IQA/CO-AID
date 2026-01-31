@@ -68,6 +68,4 @@ We evaluate participant sensitivity based on rule-based image categorization and
 
 # Outlier Removal
 To ensure the reliability of the analyzed data, participants were removed based on the three evaluation dimensions described above. Only those meeting the criteria across all three dimensions were retained.
-
-[Outlier removal](result.png) 
-
+![Outlier removal](result.png)
