@@ -58,30 +58,23 @@ The `Defects.csv` file contains human-annotated defect information for each AI-g
 | `record_id`        | Unique identifier for the annotation record (e.g., `rec_000001`) |
 | `image_id`         | Identifier for the corresponding image in `AI-generated images/` |
 | `participant_id`   | Identifier for the participant who made the annotation |
-| `Global Defects`   | List of global defect labels assigned by the participant. No coordinates. |
-| `Local Defects`    | JSON-like list of local defects. Each item contains: normalized coordinates `px` / `py` and `reasons` (list of defect types) |
-| `has_global_defect`| Boolean flag (`TRUE` / `FALSE`) indicating if any global defect was marked |
-| `has_local_defect` | Boolean flag (`TRUE` / `FALSE`) indicating if any local defect was marked |
+| `Global Defects`   | List of global defect labels assigned by the participant|
+| `Local Defects`    | JSON-like list of local defects |
 
-**Notes:**
-- `px` / `py` are normalized coordinates (0–1) relative to the image size  
-- Multiple reasons can be associated with a single local defect  
-- Global defects contain only labels; no coordinates are provided
-
-#### Example annotation row
-
-| record_id   | image_id | participant_id | Global Defects | Local Defects | has_global_defect | has_local_defect |
-|------------|----------|----------------|----------------|---------------|-----------------|-----------------|
-| rec_000015 | 1        | 18             | `["overall:style_unreal","overall:many_subject_abnormal","overall:detail_missing"]` | `[{"px":0.335,"py":0.381,"reasons":["body:body_structure"]}, {"px":0.104,"py":0.442,"reasons":["body:body_structure"]}, {"px":0.811,"py":0.435,"reasons":["body:body_structure","hands:hand_structure","hands:hand_pose"]}, {"px":0.196,"py":0.622,"reasons":["body:body_structure"]}, {"px":0.167,"py":0.552,"reasons":["others:blur_detail"]}]` | TRUE | TRUE |
 
 > Notes:
 > - `Global Defects` contains only defect labels; no coordinates.  
 > - `Local Defects` contains a list of JSON objects. Each object has:
 >   - `px` / `py`: normalized coordinates (0–1) of the defect in the image  
->   - `reasons`: list of defect types for this location  
-> - Boolean columns indicate whether any global or local defects were marked.  
-> - Multiple reasons can be associated with a single local defect (as in the 3rd defect in this example).  
+>   - `reasons`: list of defect types for this location 
 
+
+
+#### Example annotation row
+
+| record_id   | image_id | participant_id | Global Defects | Local Defects | 
+|------------|----------|----------------|----------------|---------------|
+| rec_000015 | 1        | 18             | `["overall:style_unreal","overall:many_subject_abnormal","overall:detail_missing"]` | `[{"px":0.335,"py":0.381,"reasons":["body:body_structure"]}, {"px":0.104,"py":0.442,"reasons":["body:body_structure"]}, {"px":0.811,"py":0.435,"reasons":["body:body_structure","hands:hand_structure","hands:hand_pose"]}, {"px":0.196,"py":0.622,"reasons":["body:body_structure"]}, {"px":0.167,"py":0.552,"reasons":["others:blur_detail"]}]` |
 
 
 ### Supplementary
