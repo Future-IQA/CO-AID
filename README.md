@@ -50,22 +50,15 @@ A CSV file containing the prompts used to generate each image. Each row correspo
 - **Defects.csv** 
 [`Defects.csv`](CO-AID/CO-AID/Defects.csv) 
 The `Defects.csv` file contains human-annotated defect information for each AI-generated image. Each row corresponds to one participant’s evaluation of a single image. The columns are as follows:
-| Column Name         | Description |
-|---------------------|-------------|
-| `record_id`         | Unique identifier for the annotation record (e.g., `rec_000001`) |
-| `image_id`          | Identifier for the corresponding image in `AI-generated images/` |
-| `participant_id`    | Identifier for the participant who made the annotation |
-| `Global Defects`    | List of overall/global defect labels assigned by the participant. Examples include `"overall:many_subject_abnormal"` or `"overall:many_composition_abnormal"`. No coordinates are associated. |
-| `Local Defects`     | A JSON-like list of local defects. See details below. |
-| `has_global_defect` | Boolean flag (`TRUE`/`FALSE`) indicating whether the participant marked any global defect |
-| `has_local_defect`  | Boolean flag (`TRUE`/`FALSE`) indicating whether the participant marked any local defect |
-
-**Local Defects field details:**
-
-Each entry is a JSON object containing:
-
-- `px`, `py`: normalized coordinates (0–1) of the defect location
-- `reasons`: a list of reasons/attributes describing the defect (e.g., `"body:body_proportion"`, `"hands:hand_structure"`)
+| Column Name        | Description |
+|-------------------|-------------|
+| `record_id`        | Unique identifier for the annotation record (e.g., `rec_000001`) |
+| `image_id`         | Identifier for the corresponding image in `AI-generated images/` |
+| `participant_id`   | Identifier for the participant who made the annotation |
+| `Global Defects`   | List of overall/global defect labels assigned by the participant. Examples include "overall:many_subject_abnormal" or "overall:many_composition_abnormal". No coordinates are associated. |
+| `Local Defects`    | JSON-like list of local defects. Each item contains: px/py (normalized coordinates 0–1), reasons (list of defect types, e.g., "body:body_proportion", "hands:hand_structure") |
+| `has_global_defect`| Boolean flag (TRUE/FALSE) indicating whether the participant marked any global defect |
+| `has_local_defect` | Boolean flag (TRUE/FALSE) indicating whether the participant marked any local defect |
 
 #### Example annotation row
 
