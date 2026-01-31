@@ -55,10 +55,15 @@ The `Defects.csv` file contains human-annotated defect information for each AI-g
 | `record_id`        | Unique identifier for the annotation record (e.g., `rec_000001`) |
 | `image_id`         | Identifier for the corresponding image in `AI-generated images/` |
 | `participant_id`   | Identifier for the participant who made the annotation |
-| `Global Defects`   | List of overall/global defect labels assigned by the participant. Examples include "overall:many_subject_abnormal" or "overall:many_composition_abnormal". No coordinates are associated. |
-| `Local Defects`    | JSON-like list of local defects. Each item contains: px/py (normalized coordinates 0–1), reasons (list of defect types, e.g., "body:body_proportion", "hands:hand_structure") |
-| `has_global_defect`| Boolean flag (TRUE/FALSE) indicating whether the participant marked any global defect |
-| `has_local_defect` | Boolean flag (TRUE/FALSE) indicating whether the participant marked any local defect |
+| `Global Defects`   | List of overall/global defect labels assigned by the participant. Examples: `"overall:many_subject_abnormal"`, `"overall:many_composition_abnormal"`. No coordinates. |
+| `Local Defects`    | JSON-like list of local defects. Each item contains: normalized coordinates `px` / `py` and `reasons` (list of defect types, e.g., `"body:body_proportion"`, `"hands:hand_structure"`) |
+| `has_global_defect`| Boolean flag (`TRUE` / `FALSE`) indicating if any global defect was marked |
+| `has_local_defect` | Boolean flag (`TRUE` / `FALSE`) indicating if any local defect was marked |
+
+**Notes:**
+- `px` / `py` are normalized coordinates (0–1) relative to the image size  
+- Multiple reasons can be associated with a single local defect  
+- Global defects contain only labels; no coordinates are provided
 
 #### Example annotation row
 
