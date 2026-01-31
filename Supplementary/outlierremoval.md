@@ -65,3 +65,7 @@ We evaluate participant sensitivity based on rule-based image categorization and
     H_i = sum_j (w_j * h_{i,j}) / sum_j w_j   (for all j with C_j != E)
 
 *Note: For full math rendering, use Jupyter, Typora, HackMD, or browser plugins that support KaTeX/MathJax.*
+
+# Outlier Removal
+To ensure the reliability of the analyzed data, participants were removed based on the three evaluation dimensions described above. Only those meeting the criteria across all three dimensions were retained.
+！[Outlier removal](outlier.png) illustrates the distribution of participant scores across the three evaluation dimensions after outlier removal.
