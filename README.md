@@ -1,50 +1,61 @@
-# Dataset for Paper Submission
+# Dataset for Anonymous Review
+
+This repository contains the dataset and supplementary materials used in an anonymous submission under double-blind review.
+
+All identifying information has been removed to comply with the double-blind review policy.
+
+---
 
 ## Overview
 
-This repository contains the dataset used in a submitted research paper to 【Conference / Journal name】.
-The dataset is provided for **peer review and academic research purposes only**.
+This dataset supports the study of **When Composition Doesn't Add Up: Humans Identifying Defects in AI-Generated Images**.
 
-The repository includes:
-- Image data used in the experiments
-- CSV files containing annotations and metadata
-- Supplementary materials
-No author or institutional information is included in this repository to ensure double-blind review.
+The dataset includes:
+- Image-level identifiers
+- Participant-level annotations
+- Global defect labels
+- Localized defect annotations (normalized coordinates)
+
+The dataset is intended **solely for academic research and peer review purposes**.
+
+---
+
+## Dataset Structure
+
+```text
+.
+├── data/
+│   ├── annotations.csv
+│   ├── images/
+│   │   ├── 001.png
+│   │   ├── 002.png
+│   │   └── ...
+├── supplementary/
+│   ├── additional_analysis.pdf
+│   └── ...
+├── README.md
+├── LICENSE
 
 ---
 
 ## Data Description
 
-### Images
-- Format: 【PNG】
-- Resolution: 【1024 × 1024, 2048 × 2048】
-- Color space: 【RGB】
-- Number of images: 【600】
+The primary annotation file is: data/annatations.csv
+Each row corresponds to one annotation record.
 
+### Column Name	Description
+record_id	Unique identifier for each annotation record
+image_id	Identifier of the image
+participant_id	Anonymous participant identifier
+Global Defects	List of global defect reasons (if any)
+Local Defects	List of local defect locations and reasons (if any)
 
-### Grey-Scale Maps
-- Format: 【PNG】
-- Resolution: 【1024 × 1024, 2048 × 2048】
-- Color space: 【greyscale】
-- Number of images: 【600】
+###Global Defects
+Stored as a list of global defect reason labels.
+If no global defect is reported, the field is marked as NA.
 
-
-### CSV Files
-Each CSV file contains structured information related to the images, including:
-- 【column_1】: 【description】
-- 【column_2】: 【description】
-- 【column_3】: 【description】
-
----
-
-## Directory Structure
-├── CO-AID/
-│ ├── images/ # Image files
-│ ├── images/ # Image files
-│ └── csv/ # CSV annotations / metadata
-├── supplementary/ # supplementary materials
-│ ├── outlier removal/ # Image files
-│ ├── *****/ # **
-├── LICENSE
-└── README.md
-
+###Local Defects
+Local defects are represented as a list of dictionaries, where each entry contains:
+-Normalized coordinates (px, py)
+-Reason labels
+If no local defect is reported, the field is marked as NA.
