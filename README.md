@@ -3,7 +3,10 @@
 > Official repository for the **CO-AID** dataset associated with the paper  
 > [**When Composition Doesn't Add Up: Humans Identifying Defects in AI-Generated Images**](https://github.com/Future-IQA/CO-AID)  
 > *IEEE International Workshop on Multimedia Signal Processing (MMSP) 2026*
+> 
+> Access Via arXiv(https://arxiv.org/abs/2608.25933)
 
+ 
 **Authors:** [Ruoqi Hu](https://github.com/KoCookie)†, [Chulin Zhao](https://github.com/chulinnnn)†, [Jiashuo Chang](https://scholar.google.com/citations?user=r0VXh14AAAAJ&hl=en), [Ramon Ruiz-Dolz](https://scholar.google.com/citations?hl=zh-CN&user=nHVCVWgAAAAJ), [Hanhe Lin](https://scholar.google.com/citations?hl=zh-CN&user=PtY7WbYAAAAJ)
 
 † Equal contribution
