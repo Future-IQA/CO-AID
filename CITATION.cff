@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the associated publication."
+title: "CO-AID: Composition-Oriented AI-generated Image Defects Dataset"
+type: dataset
+authors:
+  - family-names: "Hu"
+    given-names: "Ruoqi"
+  - family-names: "Zhao"
+    given-names: "Chulin"
+  - family-names: "Chang"
+    given-names: "Jiashuo"
+  - family-names: "Ruiz-Dolz"
+    given-names: "Ramon"
+  - family-names: "Lin"
+    given-names: "Hanhe"
+url: "https://github.com/Future-IQA/CO-AID"
+preferred-citation:
+  type: conference-paper
+  title: "When Composition Doesn't Add Up: Humans Identifying Defects in AI-Generated Images"
+  year: 2026
+  collection-title: "IEEE International Workshop on Multimedia Signal Processing (MMSP)"
+  url: "https://arxiv.org/abs/2608.25933"
+  authors:
+    - family-names: "Hu"
+      given-names: "Ruoqi"
+    - family-names: "Zhao"
+      given-names: "Chulin"
+    - family-names: "Chang"
+      given-names: "Jiashuo"
+    - family-names: "Ruiz-Dolz"
+      given-names: "Ramon"
+    - family-names: "Lin"
+      given-names: "Hanhe"
